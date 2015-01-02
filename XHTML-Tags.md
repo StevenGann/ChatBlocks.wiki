@@ -1,8 +1,6 @@
-# XHTML Tags
+One very useful feature for any text-based communication platform is the ability to add modifiers and emphasis to words through such rich text elements as bold, italic,  hyperlinks, and emotes. While every chat client comes up with its own way of encoding this extra data, ChatBlocks is designed to be open and extensible. To that end, message formatting is encoded as XHTML tags which are added either manually or through shortcuts in an editor plug in, and expected to be rendered by every user's viewer plug in. 
 
-	One very useful feature for any text-based communication platform is the ability to add modifiers and emphasis to words through such rich text elements as bold, italic,  hyperlinks, and emotes. While every chat client comes up with its own way of encoding this extra data, ChatBlocks is designed to be open and extensible. To that end, message formatting is encoded as XHTML tags which are added either manually or through shortcuts in an editor plug in, and expected to be rendered by every user's viewer plug in. 
-
-	Because support of every XHTML tag would be difficult to implement and impractical for use, ChatBlocks maintains a standard list of tags supported by all the default plug-ins. These tags are a small subset of XHTML, with a handful of unique tags included in the interest of improving chat. 
+Because support of every XHTML tag would be difficult to implement and impractical for use, ChatBlocks maintains a standard list of tags supported by all the default plug-ins. These tags are a small subset of XHTML, with a handful of unique tags included in the interest of improving chat. 
 
 
 ### Officially supported markup tags:
